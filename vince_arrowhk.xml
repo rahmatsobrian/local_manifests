@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Remotes -->
+  <remote name="rahmatsobrian"
+          fetch="https://github.com/rahmatsobrian"
+          revision="arrow-13.1_ext" />
+
+  <remote name="mi-thorium"
+          fetch="https://github.com/Mi-Thorium"
+          revision="a13/master" />
+
+  <remote name="alice"
+          fetch="https://github.com/Mirai-Miscellaneous"
+          revision="lineage-20.0" />
+
+  <remote name="imren0x"
+          fetch="https://github.com/imren0x"
+          revision="lineage-20" />
+
+  <remote name="night"
+          fetch="https://github.com/Project-Nightcord"
+          revision="lineage-20.0" />
+
+  <remote name="los"
+          fetch="https://github.com/LineageOS"
+          revision="lineage-20.0" />
+
+  <!-- Device Tree (Adapted for ArrowOS-HK 13.1 EXT / Pure AOSP) -->
+  <project path="device/xiaomi/vince" name="android_device_xiaomi_vince_arrowhk" groups="device" remote="rahmatsobrian" revision="arrow-13.1_ext" />
+
+  <!-- Camera Tree (Vince) -->
+  <project path="device/xiaomi/vince/camera" name="android_device_xiaomi_vince_camera" groups="device" remote="night" revision="main" />
+
+  <!-- Common Device Tree (AOSP branch) -->
+  <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common" groups="device" remote="alice" revision="a13/aosp" />
+
+  <!-- Vendor Blobs -->
+  <project path="vendor/xiaomi/vince" name="proprietary_vendor_xiaomi_vince" groups="device" remote="alice" revision="lineage-20" />
+  <project path="vendor/xiaomi/mithorium-common" name="proprietary_vendor_xiaomi_mithorium-common" groups="device" remote="mi-thorium" revision="a13/master" />
+  <project path="vendor/xiaomi/mithorium-common-graphics" name="proprietary_vendor_xiaomi_mithorium-common-graphics" groups="device" remote="mi-thorium" revision="a11/master" />
+  <project path="vendor/xiaomi/mithorium-common-4.19" name="proprietary_vendor_xiaomi_mithorium-common-4.19" groups="device" remote="mi-thorium" revision="a13/master" />
+
+  <!-- Kernel 4.19 & Techpacks -->
+  <project path="kernel/xiaomi/msm8953" name="android_kernel_qcom_msm8953" groups="device" remote="imren0x" revision="lineage-20" />
+  <project path="kernel/xiaomi/msm8953/arch/arm64/boot/dts/vendor-legacy" name="kernel_devicetree_msm-4.19" groups="device" remote="imren0x" revision="main" />
+  <project path="kernel/xiaomi/msm8953/drivers/staging/prima" name="vendor_qcom_opensource_wlan_prima" groups="device" remote="mi-thorium" revision="wlan/LA.UM.9.6.4/mithorium/master" />
+  <project path="kernel/xiaomi/msm8953/techpack/xiaomi-titanium" name="kernel_techpack_xiaomi-titanium" groups="device" remote="imren0x" revision="techpack/titanium/4.19/master" />
+  <project path="kernel/xiaomi/msm8953/techpack/audio-legacy" name="kernel_techpack_audio-legacy" groups="device" remote="imren0x" revision="audio/4.19/master" />
+
+  <!-- Mi-Thorium Hardware HALs -->
+  <project path="hardware/mithorium/common" name="android_hardware_mithorium_common" groups="device" remote="mi-thorium" revision="lineage">
+    <linkfile src="_Android.mk" dest="hardware/mithorium/Android.mk" />
+    <linkfile src="mithorium_qcom_hals.mk" dest="hardware/mithorium/mithorium_qcom_hals.mk" />
+
+    <linkfile src="guard-generic.bp" dest="hardware/mithorium/audio/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/Android.bp" />
+    <linkfile src="guard-generic.bp" dest="hardware/mithorium/audio/lineage-20.0-caf-msm8953/Android.bp" />
+    <linkfile src="guard-generic.bp" dest="hardware/mithorium/display/LA.UM.8.6.2.r1-09500-89xx.0/Android.bp" />
+
+    <linkfile src="guard-qcom-qssi-display-lineage-19.1.bp" dest="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/Android.bp" />
+    <linkfile src="guard-qcom-qssi-display.mk" dest="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/Android.mk" />
+
+    <linkfile src="guard-qcom-qssi-display-lineage-19.1.bp" dest="hardware/mithorium/display/lineage-20.0-caf-msm8953/Android.bp" />
+    <linkfile src="guard-qcom-qssi-display.mk" dest="hardware/mithorium/display/lineage-20.0-caf-msm8953/Android.mk" />
+  </project>
+
+  <!-- Display commonsys-intf -->
+  <project path="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/display" name="android_vendor_qcom_opensource_display-commonsys-intf" groups="qcom,pdk-qcom" remote="los" revision="lineage-20.0" />
+  <project path="hardware/mithorium/display/lineage-20.0-caf-msm8953/display" name="android_vendor_qcom_opensource_display-commonsys-intf" groups="qcom,pdk-qcom" remote="los" revision="lineage-20.0" />
+
+  <!-- LA.UM.8.6.2 Display -->
+  <project path="hardware/mithorium/display/LA.UM.8.6.2.r1-09500-89xx.0/display" name="android_hardware_qcom_display_mithorium" groups="device" remote="mi-thorium" revision="mithorium/LA.UM.8.6.2.r1-09500-89xx.0" />
+
+  <!-- LA.UM.9.6.4 Audio / Media / Display -->
+  <project path="hardware/mithorium/audio/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/hal" name="android_hardware_qcom_audio_mithorium" groups="device" remote="alice" revision="mithorium/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0" />
+  <project path="hardware/mithorium/media/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/hal" name="android_hardware_qcom_media_mithorium" groups="device" remote="mi-thorium" revision="mithorium/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0" />
+  <project path="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/hal" name="android_hardware_qcom_display_mithorium" groups="device" remote="mi-thorium" revision="mithorium/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0" />
+
+  <!-- CAF MSM8953 Media / Display -->
+  <project path="hardware/mithorium/media/lineage-20.0-caf-msm8953/hal" name="android_hardware_qcom_media" groups="qcom,pdk-qcom" remote="los" revision="lineage-20.0-caf-msm8953" />
+  <project path="hardware/mithorium/display/lineage-20.0-caf-msm8953/hal" name="android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" remote="los" revision="lineage-20.0-caf-msm8953" />
+
+</manifest>
