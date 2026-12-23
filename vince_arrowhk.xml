@@ -32,8 +32,8 @@
   <!-- Camera Tree (Vince) -->
   <project path="device/xiaomi/vince/camera" name="android_device_xiaomi_vince_camera" groups="device" remote="night" revision="main" />
 
-  <!-- Common Device Tree (AOSP branch) -->
-  <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common" groups="device" remote="alice" revision="a13/aosp" />
+  <!-- Common Device Tree (Adapted for ArrowOS-HK 13.1 EXT) -->
+  <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common_arrowhk" groups="device" remote="rahmatsobrian" revision="arrow-13.1_ext" />
 
   <!-- Vendor Blobs -->
   <project path="vendor/xiaomi/vince" name="proprietary_vendor_xiaomi_vince" groups="device" remote="alice" revision="lineage-20" />

@@ -5,7 +5,7 @@ Repository ini berisi file manifest fokus (`vince_arrowhk.xml`) untuk membangun 
 ## Komponen di `vince_arrowhk.xml`
 - **Device Tree:** `rahmatsobrian/android_device_xiaomi_vince_arrowhk` (`arrow-13.1_ext`)
 - **Camera Tree:** `Project-Nightcord/android_device_xiaomi_vince_camera` (`main`)
-- **Common Tree:** `Mirai-Miscellaneous/android_device_xiaomi_mithorium-common` (`a13/aosp`)
+- **Common Tree:** `rahmatsobrian/android_device_xiaomi_mithorium-common_arrowhk` (`arrow-13.1_ext`)
 - **Vendor Blobs:** `proprietary_vendor_xiaomi_vince`, `mithorium-common`, `mithorium-common-graphics`, `mithorium-common-4.19`
 - **Kernel 4.19:** `imren0x/android_kernel_qcom_msm8953` + devicetree + `wlan_prima` + `xiaomi-titanium` + `audio-legacy`
 - **Hardware HALs:** `hardware/mithorium/*` (audio, display, media)
