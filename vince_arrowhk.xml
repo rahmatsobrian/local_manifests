@@ -53,10 +53,10 @@
     <linkfile src="guard-generic.bp" dest="hardware/mithorium/audio/lineage-20.0-caf-msm8953/Android.bp" />
     <linkfile src="guard-generic.bp" dest="hardware/mithorium/display/LA.UM.8.6.2.r1-09500-89xx.0/Android.bp" />
 
-    <linkfile src="guard-qcom-qssi-display-lineage-19.1.bp" dest="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/Android.bp" />
+    <linkfile src="guard-qcom-qssi-display-lineage-18.1.bp" dest="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/Android.bp" />
     <linkfile src="guard-qcom-qssi-display.mk" dest="hardware/mithorium/display/LA.UM.9.6.4.r2-04300-89xx.QSSI13r2.0/Android.mk" />
 
-    <linkfile src="guard-qcom-qssi-display-lineage-19.1.bp" dest="hardware/mithorium/display/lineage-20.0-caf-msm8953/Android.bp" />
+    <linkfile src="guard-qcom-qssi-display-lineage-18.1.bp" dest="hardware/mithorium/display/lineage-20.0-caf-msm8953/Android.bp" />
     <linkfile src="guard-qcom-qssi-display.mk" dest="hardware/mithorium/display/lineage-20.0-caf-msm8953/Android.mk" />
   </project>
 
@@ -76,7 +76,5 @@
   <project path="hardware/mithorium/media/lineage-20.0-caf-msm8953/hal" name="android_hardware_qcom_media" groups="qcom,pdk-qcom" remote="los" revision="lineage-20.0-caf-msm8953" />
   <project path="hardware/mithorium/display/lineage-20.0-caf-msm8953/hal" name="android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" remote="los" revision="lineage-20.0-caf-msm8953" />
 
-  <!-- Dibutuhkan namespace display, tidak ada di manifest ArrowOS-HK -->
-  <project path="vendor/qcom/opensource/display" name="android_vendor_qcom_opensource_display" remote="los" revision="lineage-20.0" />
 
 </manifest>
