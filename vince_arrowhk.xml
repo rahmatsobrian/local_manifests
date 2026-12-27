@@ -30,7 +30,7 @@
   <project path="device/xiaomi/vince" name="android_device_xiaomi_vince_arrowhk" groups="device" remote="rahmatsobrian" revision="arrow-13.1_ext" />
 
   <!-- Camera Tree (Vince) -->
-  <project path="device/xiaomi/vince/camera" name="android_device_xiaomi_vince_camera" groups="device" remote="night" revision="main" />
+  <project path="device/xiaomi/vince/camera" name="android_device_xiaomi_vince_camera" groups="device" remote="night" revision="50f6e036638ab3cda3fb2cdcbc40d95c0a112ba1" />
 
   <!-- Common Device Tree (Adapted for ArrowOS-HK 13.1 EXT) -->
   <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common_arrowhk" groups="device" remote="rahmatsobrian" revision="arrow-13.1_ext" />
