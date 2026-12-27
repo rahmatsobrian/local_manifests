@@ -80,4 +80,5 @@
   <remove-project name="android_vendor_qcom_opensource_healthd-ext" />
   <project path="vendor/qcom/opensource/healthd-ext" name="android_vendor_qcom_opensource_healthd-ext" remote="los" revision="lineage-20.0" />
   <project path="packages/apps/FMRadio" name="android_packages_apps_FMRadio" remote="los" revision="lineage-20.0" />
+  <project path="vendor/qcom/opensource/libfmjni" name="android_vendor_qcom_opensource_libfmjni" remote="los" revision="lineage-20.0" />
 </manifest>
