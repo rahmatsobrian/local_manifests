@@ -41,12 +41,8 @@
   <project path="vendor/xiaomi/mithorium-common-graphics" name="proprietary_vendor_xiaomi_mithorium-common-graphics" groups="device" remote="mi-thorium" revision="a11/master" />
   <project path="vendor/xiaomi/mithorium-common-4.19" name="proprietary_vendor_xiaomi_mithorium-common-4.19" groups="device" remote="mi-thorium" revision="a13/master" />
 
-  <!-- Kernel 4.19 & Techpacks -->
-  <project path="kernel/xiaomi/msm8953" name="android_kernel_qcom_msm8953" groups="device" remote="imren0x" revision="lineage-20" />
-  <project path="kernel/xiaomi/msm8953/arch/arm64/boot/dts/vendor-legacy" name="kernel_devicetree_msm-4.19" groups="device" remote="imren0x" revision="main" />
-  <project path="kernel/xiaomi/msm8953/drivers/staging/prima" name="vendor_qcom_opensource_wlan_prima" groups="device" remote="mi-thorium" revision="wlan/LA.UM.9.6.4/mithorium/master" />
-  <project path="kernel/xiaomi/msm8953/techpack/xiaomi-titanium" name="kernel_techpack_xiaomi-titanium" groups="device" remote="imren0x" revision="techpack/titanium/4.19/master" />
-  <project path="kernel/xiaomi/msm8953/techpack/audio-legacy" name="kernel_techpack_audio-legacy" groups="device" remote="imren0x" revision="audio/4.19/master" />
+  <!-- Kernel 4.19 (DTS, prima, audio-legacy sudah termasuk) -->
+  <project path="kernel/xiaomi/msm8953" name="msm-4.19" groups="device" remote="imren0x" revision="mi8953/cip137" />
 
   <!-- Mi-Thorium Hardware HALs -->
   <project path="hardware/mithorium/common" name="android_hardware_mithorium_common" groups="device" remote="mi-thorium" revision="lineage">
