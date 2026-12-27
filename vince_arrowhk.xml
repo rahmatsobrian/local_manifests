@@ -76,4 +76,7 @@
   <project path="hardware/mithorium/media/lineage-20.0-caf-msm8953/hal" name="android_hardware_qcom_media" groups="qcom,pdk-qcom" remote="los" revision="lineage-20.0-caf-msm8953" />
   <project path="hardware/mithorium/display/lineage-20.0-caf-msm8953/hal" name="android_hardware_qcom_display" groups="pdk-qcom,qcom,qcom_display" remote="los" revision="lineage-20.0-caf-msm8953" />
 
+  <!-- Dibutuhkan namespace display, tidak ada di manifest ArrowOS-HK -->
+  <project path="vendor/qcom/opensource/display" name="android_vendor_qcom_opensource_display" remote="los" revision="lineage-20.0" />
+
 </manifest>
