@@ -30,7 +30,7 @@
   <project path="device/xiaomi/vince" name="android_device_xiaomi_vince_arrowhk" groups="device" remote="rahmatsobrian" revision="arrow-13.1_ext" />
 
   <!-- Camera Tree (Vince) -->
-  <project path="device/xiaomi/vince/camera" name="android_device_xiaomi_vince_camera" groups="device" remote="night" revision="50f6e036638ab3cda3fb2cdcbc40d95c0a112ba1" />
+  <project path="device/xiaomi/vince/camera" name="android_device_xiaomi_vince_camera" groups="device" remote="rahmatsobrian" revision="main" />
 
   <!-- Common Device Tree (Adapted for ArrowOS-HK 13.1 EXT) -->
   <project path="device/xiaomi/mithorium-common" name="android_device_xiaomi_mithorium-common_arrowhk" groups="device" remote="rahmatsobrian" revision="arrow-13.1_ext" />
@@ -81,4 +81,7 @@
   <project path="vendor/qcom/opensource/healthd-ext" name="android_vendor_qcom_opensource_healthd-ext" remote="los" revision="lineage-20.0" />
   <project path="packages/apps/FMRadio" name="android_packages_apps_FMRadio" remote="los" revision="lineage-20.0" />
   <project path="vendor/qcom/opensource/libfmjni" name="android_vendor_qcom_opensource_libfmjni" remote="los" revision="lineage-20.0" />
+  <!-- Fork berisi patch sendiri -->
+  <extend-project name="android_packages_apps_Camera2" remote="rahmatsobrian" revision="arrow-13.1-vince" />
+  <extend-project name="android_build_soong" remote="rahmatsobrian" revision="arrow-13.1-vince" />
 </manifest>
